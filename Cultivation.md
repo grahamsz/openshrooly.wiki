@@ -8,6 +8,10 @@ Depending on how your home network is set up, you may be able to access [http://
 
 <img width="800" height="395" alt="Screenshot_20250830_130100spng" src="https://github.com/user-attachments/assets/c2dea55a-dabb-4c28-ab11-9064128c1644" />
 
+## Mushroom Selection
+
+See [this page](Mushroom-Settings) for good starting values
+
 ## Setting Air Exchange Parameters
 
 The air exchange fan is the big one under the filter at the bottom of the device. Typically you'd have it run a few times per hour and for maybe a minute or two each time.
