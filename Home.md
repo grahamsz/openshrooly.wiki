@@ -10,5 +10,7 @@ The 0.1 release should have enough to cultivate mushrooms (unfortunately my own 
 
 ## Table of Contents
 
-[Installation](Installation)
-[Cultivation](Cultivation)
+* [Installation & Removal](Installation)
+* [Cultivation](Cultivation)
+* [Mushroom Recipes](Mushroom-Settings)
+* [Home Assistant Integration](Home-Assistant)
