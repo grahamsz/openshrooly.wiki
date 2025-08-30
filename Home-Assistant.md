@@ -21,7 +21,7 @@ I think the steps are rougly
 * Then Edit the YAML for the device. You'll need to merge the values that ESPHome Builder gives you with the [OpenShrooly code](https://github.com/grahamsz/openshrooly/blob/main/esphome/openshrooly.yaml)
 <img width="1064" height="740" alt="image" src="https://github.com/user-attachments/assets/8320a852-d623-40b1-b2f9-21c24e94923b" />
 
-Start with the code from github and replace the `api` `ota` and `wifi` blocks with the code that ESPBuilder gives you
+Start with the code from github and replace the `api` `ota` and `wifi` blocks with the code that ESPBuilder gives you. Don't try to use the keys in the screenshot above, they won't work for you
 
 * Opt for the Manual Download and then use that file in the OTA section of OpenShrooly's main page.
 * This should give you a version of OpenShrooly that shows up directly in HomeAssistant with all the benefits of data logging
