@@ -14,3 +14,7 @@ The 0.1 release should have enough to cultivate mushrooms (unfortunately my own 
 * [Cultivation](Cultivation)
 * [Mushroom Recipes](Mushroom-Settings)
 * [Home Assistant Integration](Home-Assistant)
+
+## History
+
+This was inspired because my Shrooly broke and I tore it apart to investigate. [My original teardown is here](https://graha.ms/posts/blog/2025-07-13-shrooly-teardown/)
