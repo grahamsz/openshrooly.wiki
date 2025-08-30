@@ -57,4 +57,4 @@ In the [release folder](https://github.com/grahamsz/openshrooly/releases/tag/dev
 
 Lots of relevant debug information shows up here. If OpenShrooly isn't behaving like you expect, there might be some good clues here.
 
-<img width="1412" height="818" alt="image" src="https://github.com/user-attachments/assets/5b54aef4-d100-4478-8e75-6a003c426f79" />
+<img src="https://github.com/user-attachments/assets/5b54aef4-d100-4478-8e75-6a003c426f79" />
