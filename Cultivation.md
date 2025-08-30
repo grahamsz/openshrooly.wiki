@@ -38,7 +38,7 @@ The air exchange fan is the big one under the filter at the bottom of the device
 
 * `Sunrise Hour` this sets the time of day that the Shrooly will turn its lights on. Note that this is the hours of day in the UTC time zone (basically London) and not your local time zone. Making this localized would obviously be good, but it's not as easy as I'd like. This probably should be roughly lined up with when your local daylight.
 * `Duration (Hours)` how long do the grow lights stay on for each day
-* `White LED Intensity` when the lights are on, this controls how bright they are
+* `White LED Intensity` when the lights are on, this controls how bright they are. Typically the Shrooly programs use a very low brightness of 5%.
 * `RGB values` The Shrooly has additional RGB LEDs that their app simply doesn't use. I'm not sure why, there's lot of [evidence](https://activegrowled.com/pages/why-blue-light-is-best-for-growing-mushrooms) that Blue light is better for growing mushrooms, but the Shrooly's RGB LEDs are much less bright than the white ones
 
 ## Environment Monitoring
