@@ -45,12 +45,12 @@ These steps assume Linux. On Windows your port may look like `COM3`, on macOS it
    Get the latest development build:  
    [OpenShrooly dev-latest release](https://github.com/grahamsz/openshrooly/releases/tag/dev-latest)
 
-   Download `shrooly.factory.bin` (The `shrooly.ota.bin` is only useful if you are runnnig an earlier OpenShrooly build).
+   Download `[openshrooly-esp32s3.factory.bin]([openshrooly-esp32s3.factory.bin](https://github.com/grahamsz/openshrooly/releases/download/dev-latest/openshrooly-esp32s3.factory.bin))` (The `shrooly.ota.bin` is only useful if you are runnnig an earlier OpenShrooly build).
 
 2. **Flash with esptool**  
    Example:
    ```bash
-   esptool --chip esp32s3 --port /dev/ttyACM0 --baud 460800 write_flash -z 0x0 shrooly.factory.bin
+   esptool --chip esp32s3 --port /dev/ttyACM0 --baud 460800 write_flash -z 0x0 openshrooly-esp32s3.factory.bin
    ```
 
 3. **First boot**  
