@@ -1,8 +1,8 @@
-## Prerequisitives
+## Prerequisitites
 
 You'll need to install ESPTool to backup your shrooly firmware and install the new version. The Shrooly is essentially build around an ESP32S3-Devkit-C so it's super easy to work with when you have the right tools.
 
-## Setting up ESPTool on Windows
+### Setting up ESPTool on Windows
 
 * Plug your Shrooly into your computer using a USB cable
 * It should be identified as a "USB JTAG/serial debug unit"
@@ -19,7 +19,7 @@ You'll need to install ESPTool to backup your shrooly firmware and install the n
 
 <img width="1008" height="403" alt="image" src="https://github.com/user-attachments/assets/bc6c1427-09c6-40ff-b5c0-59ff27891136" />
 
-## Setting up ESPTool on Linux
+### Setting up ESPTool on Linux
 
 While you could probably use the binary version on linux, it's easier to install it through Python.
 
