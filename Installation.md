@@ -1,13 +1,34 @@
-## Prerequisites
+## Prerequisitives
 
-Before flashing, install the following tool:
+You'll need to install ESPTool to backup your shrooly firmware and install the new version. The Shrooly is essentially build around an ESP32S3-Devkit-C so it's super easy to work with when you have the right tools.
 
-- **esptool.py** (for backing up and flashing):  
-  [esptool documentation](https://docs.espressif.com/projects/esptool/en/latest/)  
-  Install via pip:  
-  ```bash
-  pip install esptool
-  ```
+## Setting up ESPTool on Windows
+
+* Plug your Shrooly into your computer using a USB cable
+* It should be identified as a "USB JTAG/serial debug unit"
+
+<img width="320" height="252" alt="image" src="https://github.com/user-attachments/assets/9d4c8451-50fe-4d8e-8fd0-4c99cce47000" />
+
+* If it isn't automatically recognized you might need the driver for the [Silicon Labs CP2102N-A02-GQFN28 UART](https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers)
+* It should be assigned a COM port that you can see in Device Manager
+
+<img width="469" height="566" alt="image" src="https://github.com/user-attachments/assets/06333156-101b-4d3c-a1b0-6e17ac8888af" />
+
+* Then you can download the [Binary Version of ESPTool](https://github.com/espressif/esptool/releases)
+* Then just unzip that file and from a command prompt you can interact with your shrooly
+
+<img width="1008" height="403" alt="image" src="https://github.com/user-attachments/assets/bc6c1427-09c6-40ff-b5c0-59ff27891136" />
+
+## Setting up ESPTool on Linux
+
+While you could probably use the binary version on linux, it's easier to install it through Python.
+
+* First create folder, i use `~/dev/esptool`
+* Move into that folder and create a python virtual environment with `python -m venv .venv`
+* Then activate your virtual environment (you'll do this every time you want to use esptool) with `source .venv/bin/activate`
+* Then install esptool with `pip install esptool`
+* Then you can query your shrooly with `esptool --port /dev/ttyACM0 flash_id`
+
 
 ---
 
