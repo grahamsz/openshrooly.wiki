@@ -4,7 +4,7 @@ Once you have installed [OpenShrooly](/docs/install.md) on your Shrooly you'll b
 
 ## Log into web interface
 
-Depending on how your home network is set up, you may be able to access [http://shrooly](http://shrooly) or [http://shrooly.local](http://shrooly.local), or you might have to go look at your router and figure out which IP address was assigned to the device. When you open in a browser it should look like this
+Depending on how your home network is set up, you may be able to access [http://openshrooly](http://openshrooly) or [http://openshrooly.local](http://openshrooly.local), or you might have to go look at your router and figure out which IP address was assigned to the device. When you open in a browser it should look like this
 
 <img width="800" height="395" alt="Screenshot_20250830_130100spng" src="https://github.com/user-attachments/assets/c2dea55a-dabb-4c28-ab11-9064128c1644" />
 
