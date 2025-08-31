@@ -45,7 +45,7 @@ These steps assume Linux. On Windows your port may look like `COM3`, on macOS it
    Get the latest development build:  
    [OpenShrooly dev-latest release](https://github.com/grahamsz/openshrooly/releases/tag/dev-latest)
 
-   Download `[openshrooly-esp32s3.factory.bin](https://github.com/grahamsz/openshrooly/releases/download/dev-latest/openshrooly-esp32s3.factory.bin)` (The `shrooly.ota.bin` is only useful if you are runnnig an earlier OpenShrooly build).
+   Download `openshrooly-esp32s3.factory.bin` (The `openshrooly-esp32s3.ota.bin` file is only useful if you are running an earlier OpenShrooly build).
 
 2. **Flash with esptool**  
    Example:
