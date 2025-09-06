@@ -63,6 +63,9 @@ These steps assume Linux. On Windows your port may look like `COM3`, on macOS it
 ## Flashing the Experimental Firmware
 
 1. **Download the firmware**  
+   Get the latest stable (for very limited values of stable) build:
+   [OpenShrooly latest stable release](https://github.com/grahamsz/openshrooly/releases/latest)
+
    Get the latest development build:  
    [OpenShrooly dev-latest release](https://github.com/grahamsz/openshrooly/releases/tag/dev-latest)
 
@@ -77,11 +80,20 @@ These steps assume Linux. On Windows your port may look like `COM3`, on macOS it
 3. **First boot**  
    - After flashing, the device will create a Wi-Fi access point:  
      **SSID:** `OpenShrooly`  
-   - Connect to this AP and browse to http://192.168.4.1 and you can enter your home WiFi details
-   - (Sometimes ESP home boots up and fails to start it's DHCP server, power cycling sometimes helpes here or you can connect with a static IP like 192.168.4.2)
-   - Once configured, it will reboot and join your network. 
-   - Access the built-in web interface at the Shrooly’s IP on your LAN.  You might be able to use `http://openshrooly` or `http://openshrooly.local` if mDns works on your home network, otherwise you might have to look in your router's DHCP allocations to find the address
-   - 
+   - Connect to this AP and browse to http://192.168.4.1 
+   - Note down the name of your shrooly - it's handy to have this later. Mine is `openshrooly-040d98`
+<img width="706" height="245" alt="image" src="https://github.com/user-attachments/assets/f3f89a7a-27d0-4d93-a96f-c4364b377d1c" />
+
+   - Enter your wifi credentials and click save:
+
+<img width="684" height="198" alt="Screenshot_20250904_232915" src="https://github.com/user-attachments/assets/73ec442d-3ce6-46a9-b483-e32fde7044a8" />
+
+   - Once configured, it will reboot and join your network. I've sometimes had to pull the power from it, but it should eventually get there.
+   - Access the built-in web interface at the Shrooly’s IP on your LAN.  You might be able to use `http://openshrooly-xxxxxx` or `http://openshrooly-xxxxxx.local` if mDns works on your home network (and you noted down the address already). Otherwise look on the screen to find your IP address
+
+<img width="1143" height="851" alt="image" src="https://github.com/user-attachments/assets/87680dcc-f1dc-45f3-9218-a35576da4f22" />
+
+ 
 ---
 
 ## Restoring the Original Firmware
